@@ -81,7 +81,7 @@ namespace worldGenAccelerator
                 locationTimer = Stopwatch.StartNew();
             }
 
-            int seed = WorldGenerator.instance.GetSeed() + location.m_prefab.Name.GetStableHashCode();
+            int seed = WorldGenerator.instance.GetSeed() + location.m_prefab.name.GetStableHashCode();
             UnityEngine.Random.State state = UnityEngine.Random.state;
             UnityEngine.Random.InitState(seed);
 
@@ -303,13 +303,13 @@ namespace worldGenAccelerator
                 if (placed < location.m_quantity)
                 {
                     worldGenAcceleratorPlugin.TemplateLogger.LogWarning(
-                        $"  {location.m_prefab.Name}: placed {placed}/{location.m_quantity} (incomplete)");
+                        $"  {location.m_prefab.name}: placed {placed}/{location.m_quantity} (incomplete)");
                 }
 
                 if (worldGenAcceleratorPlugin.TimingLogsEnabled && locationTimer != null)
                 {
                     worldGenAcceleratorPlugin.TemplateLogger.LogInfo(
-                        $"  {location.m_prefab.Name}: placed {placed}/{location.m_quantity} " +
+                        $"  {location.m_prefab.name}: placed {placed}/{location.m_quantity} " +
                         $"({candidateCount} candidate zones, {iterations} point iterations) " +
                         $"in {locationTimer.ElapsedMilliseconds}ms");
                 }
