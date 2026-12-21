@@ -1,12 +1,12 @@
-# Valheim macOS Mod Template
+# World Gen Accelerator
 
-A minimal template for creating Valheim mods with BepInEx on macOS.
+World Gen Accelerator 1.0.2 supports Valheim 1.0.31 and 1.0.32.
 
 ## Prerequisites
 
 - macOS with Valheim installed via Steam
 - .NET SDK 8.0+ (`brew install dotnet`)
-- [BepInEx for macOS](https://github.com/BepInEx/BepInEx/releases) installed in Valheim
+- BepInEx for macOS installed in Valheim
 - Publicized assemblies in `Managed/publicized_assemblies/`
 
 ## Quick Start

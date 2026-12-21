@@ -4,11 +4,9 @@
 
 Optimizes location placement during world generation by caching zones by biome.
 
-## Valheim 1.0
+## Supported game version
 
-Version 1.0.1 supports the updated zone and location APIs and preserves the new
-alternate-biome placement restrictions. Fresh-world generation was tested on
-Valheim 1.0.7. Performance relative to vanilla has not been measured on this version.
+World Gen Accelerator 1.0.2 supports Valheim 1.0.31 and 1.0.32.
 
 ## Features
 
@@ -29,8 +27,7 @@ Configuration file: `BepInEx/config/warpalicious.worldGenAccelerator.cfg`.
 Optimized worlds have different location layouts from vanilla worlds with the
 same seed. Some location types may not reach their requested placement count.
 
-## Support and source
+## Support
 
 - [Discord](https://discord.gg/3aaru2VyHJ)
-- [Source code](https://github.com/jneb802/worldGenAccelerator)
 - [Support development on Ko-fi](https://ko-fi.com/warpalicious)
